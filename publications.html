@@ -20,7 +20,7 @@
         content="Explore peer-reviewed scientific articles, review papers, and forthcoming research by Md. Mustak Khan.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://md-mustak-khan.github.io/publications.html">
-    <meta property="og:image" content="https://md-mustak-khan.github.io/images/Md.%20Mustak%20khan.png">
+    <meta property="og:image" content="https://md-mustak-khan.github.io/images/profile/md-mustak-khan.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,8 +30,8 @@
     <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="stylesheet" href="assets/css/styles-extended.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="shortcut icon" type="image/png" href="logo_main.png" />
-    <link rel="icon" type="image/png" href="logo_main.png" />
+    <link rel="shortcut icon" type="image/png" href="images/brand/logo-main.png" />
+    <link rel="icon" type="image/png" href="images/brand/logo-main.png" />
 </head>
 
 <body>
@@ -41,7 +41,7 @@
     <nav class="navbar">
         <div class="nav-container">
             <div class="nav-logo">
-                <a href="https://md-mustak-khan.github.io/"><img src="logo_main.png" alt="Logo"
+                <a href="https://md-mustak-khan.github.io/"><img src="images/brand/logo-main.png" alt="Logo"
                         style="height: 40px;"></a>
             </div>
             <ul class="nav-menu">
@@ -218,6 +218,50 @@
                         </button>
                     </div>
 
+                    <!-- Collapsible Key Figures Strip (Paper 1) -->
+                    <div class="pub-figures-box">
+                        <button type="button" class="pub-figures-toggle-btn" onclick="toggleKeyFigures('figures-paper-1', this)" aria-expanded="false" aria-controls="figures-paper-1">
+                            <i class="fas fa-images"></i>
+                            <span>View Key Figures (3)</span>
+                            <i class="fas fa-chevron-down pub-fig-chevron"></i>
+                        </button>
+                        <div class="pub-figures-panel" id="figures-paper-1">
+                            <div class="pub-figures-grid pub-figures-grid--3">
+                                <div class="pub-fig-item">
+                                    <a href="images/figures/paper1-fig2-rutin-docking.png" class="pub-fig-thumb pub-lightbox-link" data-title="Fig. 2 — Three-dimensional (A, B) and two-dimensional (C) interaction profiles of the rutin-VP40 complex" data-caption="Original published figure from Rahman et al. (Scientific Reports, 2026) mapping hydrophobic/hydrophilic VP40 binding pocket surface and hydrogen-bond / pi-stacking contacts with Rutin (-10.4 kcal/mol)." data-doi="https://doi.org/10.1038/s41598-026-71976-3" data-doi-label="DOI: 10.1038/s41598-026-71976-3">
+                                        <img src="images/figures/paper1-fig2-rutin-docking.png" alt="Scientific Reports Fig. 2: 3D and 2D interaction profiles of the rutin-VP40 complex" loading="lazy">
+                                    </a>
+                                    <div class="pub-fig-caption">
+                                        <strong>Fig. 2: Rutin&ndash;VP40 3D &amp; 2D Interactions</strong>
+                                        Active-site binding topology and H-bond contacts (-10.4 kcal/mol).
+                                    </div>
+                                </div>
+                                <div class="pub-fig-item">
+                                    <a href="images/figures/paper1-fig1-vp40-structure.png" class="pub-fig-thumb pub-lightbox-link" data-title="Fig. 1 — Ramachandran plot (a) and visualization (b) of MARV VP40" data-caption="Original published figure from Rahman et al. (Scientific Reports, 2026): PROCHECK stereochemical validation (91.9% most favored, 0.0% disallowed, QMEAN 0.88) and refined 3D structure." data-doi="https://doi.org/10.1038/s41598-026-71976-3" data-doi-label="DOI: 10.1038/s41598-026-71976-3">
+                                        <img src="images/figures/paper1-fig1-vp40-structure.png" alt="Scientific Reports Fig. 1: Ramachandran plot and 3D visualization of VP40" loading="lazy">
+                                    </a>
+                                    <div class="pub-fig-caption">
+                                        <strong>Fig. 1: VP40 Structure &amp; Validation</strong>
+                                        PROCHECK Ramachandran plot (91.9% favored) &amp; target ribbon model.
+                                    </div>
+                                </div>
+                                <div class="pub-fig-item">
+                                    <a href="images/figures/paper1-fig15-rutin-dft.png" class="pub-fig-thumb pub-lightbox-link" data-title="Fig. 15 — Frontier molecular orbital analysis of Rutin: (a) HOMO and (b) LUMO" data-caption="Original published DFT frontier orbital plots from Rahman et al. (Scientific Reports, 2026) showing HOMO and LUMO distributions with a 4.13 eV energy gap." data-doi="https://doi.org/10.1038/s41598-026-71976-3" data-doi-label="DOI: 10.1038/s41598-026-71976-3">
+                                        <img src="images/figures/paper1-fig15-rutin-dft.png" alt="Scientific Reports Fig. 15: Frontier molecular orbitals HOMO and LUMO of Rutin" loading="lazy">
+                                    </a>
+                                    <div class="pub-fig-caption">
+                                        <strong>Fig. 15: DFT HOMO &amp; LUMO Orbitals</strong>
+                                        Frontier orbital electronic density mapping (4.13 eV gap).
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pub-fig-links">
+                                <span>Open Access (CC BY 4.0) &middot; DOI: <a href="https://doi.org/10.1038/s41598-026-71976-3" target="_blank" rel="noopener noreferrer">10.1038/s41598-026-71976-3</a></span>
+                                <a href="research.html#research-visuals">Open in Research Visuals &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+
                     <!-- Hidden Citations for Copying -->
                     <div id="citation-apa-marburg" style="display:none;">Rahman, M. F., Khan, M. M., Ahmed, M. H., Dutta, S., Tapti, F. N., Tasnim, U. M., Talukder, M., Rahman, M. M., Imtiaz, M. F., Roman, M. T. H., Ankhi, L. K., & Al-Forkan, M. (2026). A multi-level computational analysis identifies Ocimum basilicum phytochemicals as potent inhibitors of the Marburg virus VP40 matrix protein. Scientific Reports, 16, 32082. https://doi.org/10.1038/s41598-026-71976-3</div>
                     <div id="citation-bibtex-marburg" style="display:none;">@article{rahman2026marburg,
@@ -375,6 +419,50 @@
                         </button>
                     </div>
 
+                    <!-- Collapsible Key Figures Strip (Paper 2) -->
+                    <div class="pub-figures-box">
+                        <button type="button" class="pub-figures-toggle-btn" onclick="toggleKeyFigures('figures-paper-2', this)" aria-expanded="false" aria-controls="figures-paper-2">
+                            <i class="fas fa-images"></i>
+                            <span>View Key Figures (3)</span>
+                            <i class="fas fa-chevron-down pub-fig-chevron"></i>
+                        </button>
+                        <div class="pub-figures-panel" id="figures-paper-2">
+                            <div class="pub-figures-grid pub-figures-grid--3">
+                                <div class="pub-fig-item">
+                                    <a href="images/figures/paper2-fig1-pharming-workflow.png" class="pub-fig-thumb pub-lightbox-link" data-title="Figure 1 — Main stages involved in making biopharmaceuticals using plant systems" data-caption="Original published workflow from Ahmed et al. (Engineering in Life Sciences, 2026) illustrating gene design, plant transformation, growth, protein extraction/purification, and formulation." data-doi="https://doi.org/10.1002/elsc.70075" data-doi-label="DOI: 10.1002/elsc.70075">
+                                        <img src="images/figures/paper2-fig1-pharming-workflow.png" alt="Engineering in Life Sciences Figure 1: Five stages of plant molecular pharming" loading="lazy">
+                                    </a>
+                                    <div class="pub-fig-caption">
+                                        <strong>Figure 1: Five-Stage Biofactory Pipeline</strong>
+                                        Gene vector design, transformation, cultivation, purification, and clinical formulation.
+                                    </div>
+                                </div>
+                                <div class="pub-fig-item">
+                                    <a href="images/figures/paper2-fig2-agrobacterium-overview.png" class="pub-fig-thumb pub-lightbox-link" data-title="Figure 2 — Agrobacterium-mediated molecular pharming: An overview" data-caption="Original published schematic from Ahmed et al. (Engineering in Life Sciences, 2026) detailing steps 01–07 from plasmid preparation through plant agroinfiltration and protein synthesis." data-doi="https://doi.org/10.1002/elsc.70075" data-doi-label="DOI: 10.1002/elsc.70075">
+                                        <img src="images/figures/paper2-fig2-agrobacterium-overview.png" alt="Engineering in Life Sciences Figure 2: Agrobacterium-mediated molecular pharming overview" loading="lazy">
+                                    </a>
+                                    <div class="pub-fig-caption">
+                                        <strong>Figure 2: <em>Agrobacterium</em> Delivery Steps</strong>
+                                        Stepwise cloning, <em>A. tumefaciens</em> transfer, agroinfiltration, and recombinant synthesis.
+                                    </div>
+                                </div>
+                                <div class="pub-fig-item">
+                                    <a href="images/figures/paper2-fig4-platform-advantages.png" class="pub-fig-thumb pub-lightbox-link" data-title="Figure 4 — Plant-based vs. traditional mammalian cell-culture systems" data-caption="Original published radar comparison from Ahmed et al. (Engineering in Life Sciences, 2026) evaluating scalability, cost-effectiveness, safety profile, speed to market, and PTM complexity." data-doi="https://doi.org/10.1002/elsc.70075" data-doi-label="DOI: 10.1002/elsc.70075">
+                                        <img src="images/figures/paper2-fig4-platform-advantages.png" alt="Engineering in Life Sciences Figure 4: Radar comparison of plant-based vs mammalian production" loading="lazy">
+                                    </a>
+                                    <div class="pub-fig-caption">
+                                        <strong>Figure 4: Host Platform Radar Comparison</strong>
+                                        Plant-based advantages in cost, scalability, and safety relative to mammalian systems.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pub-fig-links">
+                                <span>Wiley Open Access &middot; DOI: <a href="https://doi.org/10.1002/elsc.70075" target="_blank" rel="noopener noreferrer">10.1002/elsc.70075</a></span>
+                                <a href="research.html#research-visuals">Open in Research Visuals &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+
                     <!-- Hidden Citations for Copying -->
                     <div id="citation-apa" style="display:none;">Ahmed, M. H., Khan, M. M., Dutta, S., Rahman, M. F.,
                         Islam, M. S., Hosen, M. N., Hossain, M. S., & Rahman, M. A. (2026). Molecular Pharming:
@@ -493,7 +581,7 @@
                     </h3>
                     <p class="prep-authors">
                         <a href="about.html" class="pub-author-link author-highlight"><strong>Md. Mustak
-                                Khan</strong></a>, R. Sharma, Suman Mojumder, Dwaipayan Sikdar, et al.
+                                Khan</strong></a>, Rahul Sharma, Suman Mojumder, Dwaipayan Sikdar, et al.
                     </p>
                     <p class="prep-institution">
                         <i class="fas fa-university"></i> Department of Biochemistry and Molecular Biology, University
@@ -578,7 +666,7 @@
             <div class="footer-content">
                 <div class="footer-column">
                     <div class="footer-brand-header">
-                        <a href="https://md-mustak-khan.github.io/"><img src="logo_main.png" alt="Logo"
+                        <a href="https://md-mustak-khan.github.io/"><img src="images/brand/logo-main.png" alt="Logo"
                                 class="footer-logo"></a>
                         <h3 class="footer-brand-title">Md. Mustak Khan</h3>
                     </div>
@@ -645,7 +733,21 @@
         </div>
     </footer>
 
-    <!-- Interactive Scripts for Abstract Toggle & Citation Copy -->
+    <div class="visual-lightbox" id="pub-visual-lightbox" role="dialog" aria-modal="true" aria-labelledby="pub-lb-title">
+        <div class="visual-lightbox-dialog">
+            <button type="button" class="visual-lightbox-close" id="pub-lb-close" aria-label="Close figure preview">
+                <i class="fas fa-times"></i>
+            </button>
+            <img src="" alt="" class="visual-lightbox-img" id="pub-lb-img">
+            <div class="visual-lightbox-meta">
+                <h3 id="pub-lb-title"></h3>
+                <p id="pub-lb-caption"></p>
+                <a href="#" class="visual-doi-link" id="pub-lb-doi"></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interactive Scripts for Abstract Toggle, Key Figures & Citation Copy -->
     <script>
         function toggleAbstract(id) {
             const content = document.getElementById(id);
@@ -660,6 +762,69 @@
                 if (icon) icon.innerHTML = '<i class="fas fa-chevron-up"></i>';
             }
         }
+
+        function toggleKeyFigures(panelId, btn) {
+            const panel = document.getElementById(panelId);
+            if (!panel) return;
+            const isOpen = panel.classList.toggle('show');
+            if (btn) {
+                btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                const chevron = btn.querySelector('.pub-fig-chevron');
+                if (chevron) {
+                    chevron.classList.toggle('fa-chevron-down', !isOpen);
+                    chevron.classList.toggle('fa-chevron-up', isOpen);
+                }
+            }
+        }
+
+        (function () {
+            const lightbox = document.getElementById('pub-visual-lightbox');
+            const img = document.getElementById('pub-lb-img');
+            const title = document.getElementById('pub-lb-title');
+            const caption = document.getElementById('pub-lb-caption');
+            const doi = document.getElementById('pub-lb-doi');
+            const closeBtn = document.getElementById('pub-lb-close');
+
+            document.querySelectorAll('.pub-lightbox-link').forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    img.src = link.getAttribute('href');
+                    img.alt = link.getAttribute('data-title');
+                    title.textContent = link.getAttribute('data-title');
+                    caption.textContent = link.getAttribute('data-caption');
+                    const doiHref = link.getAttribute('data-doi');
+                    const doiLabel = link.getAttribute('data-doi-label');
+                    if (doiHref) {
+                        doi.href = doiHref;
+                        doi.textContent = doiLabel || doiHref;
+                        if (doiHref.startsWith('http')) {
+                            doi.target = '_blank';
+                            doi.rel = 'noopener noreferrer';
+                        } else {
+                            doi.removeAttribute('target');
+                            doi.removeAttribute('rel');
+                        }
+                        doi.style.display = 'inline-flex';
+                    } else {
+                        doi.style.display = 'none';
+                    }
+                    lightbox.classList.add('open');
+                });
+            });
+
+            function closePubLightbox() {
+                lightbox.classList.remove('open');
+            }
+            if (closeBtn) closeBtn.addEventListener('click', closePubLightbox);
+            if (lightbox) {
+                lightbox.addEventListener('click', (e) => {
+                    if (e.target === lightbox) closePubLightbox();
+                });
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape' && lightbox.classList.contains('open')) closePubLightbox();
+                });
+            }
+        })();
 
         function copyCitation(type) {
             let elId = type;
